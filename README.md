@@ -7,7 +7,7 @@ Video-based classification of 13 CPR errors. The four notebooks contain the impl
 | 1 | [RGB classification](cs541_cpr_videomae2_v2.ipynb) | Frozen VideoMAE V2, training and checkpoint loading, validation thresholds, Kaggle CSV export |
 | 2 | [Optical-flow evaluation](part2_optical_flow.ipynb) | RAFT-small inference and comparison with the TV-L1 reference |
 | 3 | [Pose evaluation](part3_pose.ipynb) | YOLO11n inference and comparison with the AlphaPose reference |
-| 4 | [Multimodal experiments](part4_multimodal.ipynb) | Fusion ablations, training to 60 epochs, extractor comparisons, dropout and last-block fine-tuning |
+| 4 | [Multimodal experiments](part4_multimodal.ipynb) | Fusion ablations, training to 60 epochs, extractor comparisons, dropout, last-block fine-tuning and warm-start augmentation |
 
 ## Setup
 
